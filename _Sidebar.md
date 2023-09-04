@@ -1,5 +1,5 @@
 # Operation System
 
 ## Process
-- Process
-- Process Scheduling
+- [Process](https://github.com/challenger71498/computer-science/wiki/Process)
+- [Process Scheduling](https://github.com/challenger71498/computer-science/wiki/Process)
