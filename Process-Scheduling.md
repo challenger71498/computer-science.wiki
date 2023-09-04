@@ -34,3 +34,17 @@ When a process has been `Dispatched`, transitions to the `Ready` state may occur
 > This is only nessesary when memory is overcommitted and must be freed up.
 
 # Context Switch
+`Interrupts` cause the operation system to change a CPU core from its current tasks and to run a *kernel routine*.
+
+When it occurs, system needs to save the current `Context` of the process.
+
+- `State Save` - a `Context` is being saved from running process
+- `State Restore` - a `Context` is being restored
+
+Switching the CPU core to another process is **pure overhead**, and there is **no useful work** while switching.
+
+> A typical speed of context switching is about a several microseconds.
+
+> Context-switch times are highly dependent on hardware support.
+
+> Meanwhile in mobile systems, they implement multitasking by using foreground and background application on iOS, or services on Android.
