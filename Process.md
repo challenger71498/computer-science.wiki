@@ -43,3 +43,5 @@ As known as `Task Control Block`(`TCB`).
 - Memory-Management Information - base & limit registers, page tables, segment tables.
 - Accouting Information - CPU and real time used, account numbers, process numbers, etc.
 - I/O Status Information - list of I/O devices, open files, etc.
+
+> On systems that support threads, the PCB is extended to include information for each thread.
