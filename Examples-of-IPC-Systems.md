@@ -121,6 +121,7 @@ Functions of Mach messaage API are:
 # Windows
 
 - `Subsystems`: multiple operating environments; application programs communicate with these subsystems via a message-passing mechanism.
+> Note: Need more description about what the "Window Subsystem" is.
 - `Advanced Local Procedure Call` (`ALPC`): communication between two processes on the same machine, similar to the standard `Remote Procedure Call`, or `RPC`.
   - `ALPC` is not the part of the Windows API; hence it is not visible to the application programmer.
   - The RPC is handled indirectly through an ALPC procedure call.
