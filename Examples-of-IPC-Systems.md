@@ -1,4 +1,4 @@
-> In my opinion, `pipe` is the most important thing in this chapter. Although the book demonstrates the pipe at last, I have brought it to the first. The rest of those are optional; you may read if you have an interest in.
+> In my opinion, `pipe` is the most important thing in this chapter. The rest of those are optional; you may read if you have an interest in.
 
 # Pipes
 
