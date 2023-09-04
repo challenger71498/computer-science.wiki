@@ -45,3 +45,6 @@ As known as `Task Control Block`(`TCB`).
 - I/O Status Information - list of I/O devices, open files, etc.
 
 > On systems that support threads, the PCB is extended to include information for each thread.
+
+# I/O-Bound Process, CPU-Bound Process
+`I/O-Bound Process` spends more time on I/O then computations, vise versa.
