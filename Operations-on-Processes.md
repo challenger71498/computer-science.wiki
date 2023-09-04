@@ -54,7 +54,7 @@ Some systems does not allow a child to exist when parent is temrinated.
 
 > Cascading termination is normally initiated by operating system.
 
-## Resource deallocation
+## Resource Deallocation
 
 The child process entry in the process table **must be remain there** until the parent calls `wait()`, as the process table contains the process' exit status.
 
@@ -66,7 +66,7 @@ Once the parent process calls `wait()`, the zombie process is released.
 
 > All processes transition to this state whewn they terminate, but generally they exist as zombies only briefly.
 
-## Orphan process
+## Orphan Process
 
 A terminated process which parent **did not invoke** `wait()` and **terminated**.
 
