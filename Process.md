@@ -47,4 +47,4 @@ As known as `Task Control Block`(`TCB`).
 > On systems that support threads, the PCB is extended to include information for each thread.
 
 # I/O-Bound Process, CPU-Bound Process
-`I/O-Bound Process` spends more time on I/O then computations, vise versa.
+`I/O-Bound Process` spends more time on I/O then computations, `CPU-Bound Process` as the opposite.
