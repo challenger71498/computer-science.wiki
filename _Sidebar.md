@@ -8,3 +8,7 @@
 - [Operations on Processes](https://github.com/challenger71498/computer-science/wiki/Operations-on-Processes)
 - [Interprocess Communication (IPC)](https://github.com/challenger71498/computer-science/wiki/Interprocess-Communication-(IPC))
 - [Examples of IPC Systems](https://github.com/challenger71498/computer-science/wiki/Examples-of-IPC-Systems)
+
+# [Computer Networks](https://github.com/challenger71498/computer-science/wiki/Computer-Networks)
+- [Socket](https://github.com/challenger71498/computer-science/wiki/Socket)
+- [Remote Procedure Call(RPC)](https://github.com/challenger71498/computer-science/wiki/Remote-Procedure-Call-(RPC))
